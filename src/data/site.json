@@ -1,0 +1,255 @@
+{
+  "folder": "GroceryFood",
+  "slug": "grocery-food",
+  "brand": "GOODDAY",
+  "niche": "Grocery & food",
+  "slogan": "Good food, every day.",
+  "line": "Fresh picks and pantry favourites for your everyday table.",
+  "about": "Goodday is a fictional neighbourhood market inspired by seasonal produce, honest staples, and simple pleasures.",
+  "tone": "fresh",
+  "colors": [
+    "#f8f6eb",
+    "#21452e",
+    "#ef7a3c",
+    "#e8edcf"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Fresh Produce",
+      "slug": "fresh-produce",
+      "image": "/media/category-0.svg",
+      "description": "Explore our fresh produce edit."
+    },
+    {
+      "name": "Pantry",
+      "slug": "pantry",
+      "image": "/media/category-1.svg",
+      "description": "Explore our pantry edit."
+    },
+    {
+      "name": "Bakery",
+      "slug": "bakery",
+      "image": "/media/category-2.svg",
+      "description": "Explore our bakery edit."
+    },
+    {
+      "name": "Drinks",
+      "slug": "drinks",
+      "image": "/media/category-3.svg",
+      "description": "Explore our drinks edit."
+    },
+    {
+      "name": "Dairy",
+      "slug": "dairy",
+      "image": "/media/category-4.svg",
+      "description": "Explore our dairy edit."
+    },
+    {
+      "name": "Snacks",
+      "slug": "snacks",
+      "image": "/media/category-5.svg",
+      "description": "Explore our snacks edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Seasonal Produce Box",
+      "slug": "seasonal-produce-box",
+      "category": "fresh-produce",
+      "price": 22,
+      "oldPrice": 26,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered seasonal produce box for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Crisp Apple Pack",
+      "slug": "crisp-apple-pack",
+      "category": "fresh-produce",
+      "price": 6,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered crisp apple pack for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Extra Virgin Olive Oil",
+      "slug": "extra-virgin-olive-oil",
+      "category": "pantry",
+      "price": 16,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered extra virgin olive oil for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Slow-Cooked Tomato Sauce",
+      "slug": "slow-cooked-tomato-sauce",
+      "category": "pantry",
+      "price": 9,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered slow-cooked tomato sauce for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Sourdough Country Loaf",
+      "slug": "sourdough-country-loaf",
+      "category": "bakery",
+      "price": 8,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered sourdough country loaf for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Butter Croissants",
+      "slug": "butter-croissants",
+      "category": "bakery",
+      "price": 7,
+      "oldPrice": 8,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered butter croissants for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Cold Pressed Orange Juice",
+      "slug": "cold-pressed-orange-juice",
+      "category": "drinks",
+      "price": 7,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered cold pressed orange juice for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Sparkling Citrus Water",
+      "slug": "sparkling-citrus-water",
+      "category": "drinks",
+      "price": 4,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered sparkling citrus water for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Farmhouse Greek Yogurt",
+      "slug": "farmhouse-greek-yogurt",
+      "category": "dairy",
+      "price": 6,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered farmhouse greek yogurt for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Cultured Butter",
+      "slug": "cultured-butter",
+      "category": "dairy",
+      "price": 5,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered cultured butter for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Roasted Almond Mix",
+      "slug": "roasted-almond-mix",
+      "category": "snacks",
+      "price": 10,
+      "oldPrice": 12,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered roasted almond mix for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Dark Chocolate Bites",
+      "slug": "dark-chocolate-bites",
+      "category": "snacks",
+      "price": 8,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered dark chocolate bites for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
