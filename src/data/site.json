@@ -18,37 +18,37 @@
     {
       "name": "Fresh Produce",
       "slug": "fresh-produce",
-      "image": "/media/category-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "Explore our fresh produce edit."
     },
     {
       "name": "Pantry",
       "slug": "pantry",
-      "image": "/media/category-1.svg",
+      "image": "/media/edit-1.webp",
       "description": "Explore our pantry edit."
     },
     {
       "name": "Bakery",
       "slug": "bakery",
-      "image": "/media/category-2.svg",
+      "image": "/media/edit-2.webp",
       "description": "Explore our bakery edit."
     },
     {
       "name": "Drinks",
       "slug": "drinks",
-      "image": "/media/category-3.svg",
+      "image": "/media/edit-3.webp",
       "description": "Explore our drinks edit."
     },
     {
       "name": "Dairy",
       "slug": "dairy",
-      "image": "/media/category-4.svg",
+      "image": "/media/edit-4.webp",
       "description": "Explore our dairy edit."
     },
     {
       "name": "Snacks",
       "slug": "snacks",
-      "image": "/media/category-5.svg",
+      "image": "/media/edit-5.webp",
       "description": "Explore our snacks edit."
     }
   ],
@@ -60,7 +60,7 @@
       "price": 22,
       "oldPrice": 26,
       "badge": "Best seller",
-      "image": "/media/product-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered seasonal produce box for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -75,7 +75,7 @@
       "price": 6,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-1.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered crisp apple pack for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -90,7 +90,7 @@
       "price": 16,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-2.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered extra virgin olive oil for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -105,7 +105,7 @@
       "price": 9,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-3.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered slow-cooked tomato sauce for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -120,7 +120,7 @@
       "price": 8,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-4.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered sourdough country loaf for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -135,7 +135,7 @@
       "price": 7,
       "oldPrice": 8,
       "badge": "Best seller",
-      "image": "/media/product-5.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered butter croissants for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -150,7 +150,7 @@
       "price": 7,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-6.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered cold pressed orange juice for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -165,7 +165,7 @@
       "price": 4,
       "oldPrice": null,
       "badge": "New",
-      "image": "/media/product-7.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered sparkling citrus water for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -180,7 +180,7 @@
       "price": 6,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-8.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered farmhouse greek yogurt for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -195,7 +195,7 @@
       "price": 5,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-9.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered cultured butter for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -210,7 +210,7 @@
       "price": 10,
       "oldPrice": 12,
       "badge": "Best seller",
-      "image": "/media/product-10.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered roasted almond mix for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -225,7 +225,7 @@
       "price": 8,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-11.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered dark chocolate bites for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
