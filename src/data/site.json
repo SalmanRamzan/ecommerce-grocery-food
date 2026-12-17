@@ -75,7 +75,7 @@
       "price": 6,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/edit-0.webp",
+      "image": "/media/alternate-0.webp",
       "description": "A considered crisp apple pack for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -105,7 +105,7 @@
       "price": 9,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/edit-1.webp",
+      "image": "/media/alternate-1.webp",
       "description": "A considered slow-cooked tomato sauce for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -135,7 +135,7 @@
       "price": 7,
       "oldPrice": 8,
       "badge": "Best seller",
-      "image": "/media/edit-2.webp",
+      "image": "/media/alternate-2.webp",
       "description": "A considered butter croissants for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -165,7 +165,7 @@
       "price": 4,
       "oldPrice": null,
       "badge": "New",
-      "image": "/media/edit-3.webp",
+      "image": "/media/alternate-3.webp",
       "description": "A considered sparkling citrus water for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -195,7 +195,7 @@
       "price": 5,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/edit-4.webp",
+      "image": "/media/alternate-4.webp",
       "description": "A considered cultured butter for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -225,7 +225,7 @@
       "price": 8,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/edit-5.webp",
+      "image": "/media/alternate-5.webp",
       "description": "A considered dark chocolate bites for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
